@@ -43,6 +43,11 @@ when.path = { exact = "/journal/page/2" }
 action.rewrite = { target = "/pages/journal/page/2.html", if_no_file = false }
 
 [[rule]]
+id = "rewrite-journal-uslugi-dizajnera-interera"
+when.path = { exact = "/journal/uslugi-dizajnera-interera" }
+action.rewrite = { target = "/pages/journal/uslugi-dizajnera-interera.html", if_no_file = false }
+
+[[rule]]
 id = "rewrite-journal-sdelat-dizajn-proekt-kvartiry"
 when.path = { exact = "/journal/sdelat-dizajn-proekt-kvartiry" }
 action.rewrite = { target = "/pages/journal/sdelat-dizajn-proekt-kvartiry.html", if_no_file = false }
