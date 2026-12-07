@@ -43,6 +43,16 @@ when.path = { exact = "/journal/page/2" }
 action.rewrite = { target = "/pages/journal/page/2.html", if_no_file = false }
 
 [[rule]]
+id = "rewrite-journal-page-3"
+when.path = { exact = "/journal/page/3" }
+action.rewrite = { target = "/pages/journal/page/3.html", if_no_file = false }
+
+[[rule]]
+id = "rewrite-journal-remont-pod-klyuch-s-dizajn-proektom"
+when.path = { exact = "/journal/remont-pod-klyuch-s-dizajn-proektom" }
+action.rewrite = { target = "/pages/journal/remont-pod-klyuch-s-dizajn-proektom.html", if_no_file = false }
+
+[[rule]]
 id = "rewrite-journal-uslugi-dizajnera-interera"
 when.path = { exact = "/journal/uslugi-dizajnera-interera" }
 action.rewrite = { target = "/pages/journal/uslugi-dizajnera-interera.html", if_no_file = false }
