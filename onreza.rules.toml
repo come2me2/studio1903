@@ -48,6 +48,11 @@ when.path = { exact = "/journal/page/3" }
 action.rewrite = { target = "/pages/journal/page/3.html", if_no_file = false }
 
 [[rule]]
+id = "rewrite-journal-dizajn-proekt-remonta-kvartiry"
+when.path = { exact = "/journal/dizajn-proekt-remonta-kvartiry" }
+action.rewrite = { target = "/pages/journal/dizajn-proekt-remonta-kvartiry.html", if_no_file = false }
+
+[[rule]]
 id = "rewrite-journal-sdelat-dizajn-kvartiry"
 when.path = { exact = "/journal/sdelat-dizajn-kvartiry" }
 action.rewrite = { target = "/pages/journal/sdelat-dizajn-kvartiry.html", if_no_file = false }
